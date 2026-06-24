@@ -13,3 +13,4 @@ LOG_LEVEL   = os.getenv("LOG_LEVEL", "INFO")
 
 
 NGROK_URL         = os.getenv("NGROK_URL", "")
+SARVAM_API_KEY = os.getenv("SARVAM_API_KEY", "")
